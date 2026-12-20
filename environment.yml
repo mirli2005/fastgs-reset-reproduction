@@ -1,0 +1,21 @@
+name: fastgs-reset
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.7.13
+  - pip=22.3.1
+  - pytorch=1.12.1
+  - torchvision=0.13.1
+  - pytorch-mutex=1.0=cuda
+  - cudatoolkit=11.6
+  - numpy=1.21.6
+  - pillow=9.4.0
+  - matplotlib-base=3.3.2
+  - plyfile=0.8.1
+  - ninja
+  - pip:
+      - tqdm==4.67.1
+      - wandb==0.18.7
+      - websockets==10.3
